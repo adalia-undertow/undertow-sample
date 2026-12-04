@@ -65,13 +65,15 @@ GROUP BY ALL ORDER BY minute_utc, usd DESC;
 
 ## The rest of the data
 
-- Live maps for twelve coins by API, paid per call in USDC over x402: 0.01 USDC per coin,
-  0.08 USDC for all twelve. No account needed. See [liq.adalia.ee](https://liq.adalia.ee/?s=gh).
-- The full liquidation records, the map history and Hyperliquid positions with their
-  liquidation prices: on request, with an evaluation sample, while their API endpoints
-  are built.
-- Contact: [@adaliaundertow](https://x.com/adaliaundertow) on X, or the contact details
-  on [liq.adalia.ee](https://liq.adalia.ee/?s=gh).
+- Live maps for twelve coins by API. By subscription: Builder, $249 a month or $2,490 a
+  year, with a 24-hour rolling history. Per call in USDC over x402, no account needed:
+  0.01 USDC per coin, 0.08 USDC for all twelve. See
+  [pricing](https://liq.adalia.ee/pricing.html).
+- Longer map history and per-minute liquidation records: on request, by agreement.
+- This sample is the week of 2026-10-14 to 2026-10-20. The map served today uses a
+  later model and a different set of exchange inputs.
+- Contact: undertow-support@adalia.ee, or
+  [@adaliaundertow](https://x.com/adaliaundertow) on X.
 
 ## License
 
